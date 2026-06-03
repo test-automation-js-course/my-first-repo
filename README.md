@@ -7,6 +7,6 @@
 - Python
 - Java
 - C++
-
-
-
+Контакты:
+telegram:@Nikitaexample
+Телефон:+375447777777
