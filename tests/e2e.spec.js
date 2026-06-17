@@ -6,7 +6,7 @@ import { CheckoutStepOnePage } from "../pages/checkout.step.one.page.js";
 import { CheckoutStepTwoPage } from "../pages/checkout.step.two.page.js";
 import { CheckoutCompletePage } from "../pages/checkout.complete.page.js";
 
-test("E2E scenario for purchasing the most expensive item", async ({
+test("E2E scenario for purchasing the most expensive item @ui", async ({
   page,
 }) => {
   const loginPage = new LoginPage(page);

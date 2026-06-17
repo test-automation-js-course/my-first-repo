@@ -1,6 +1,6 @@
 const { test, expect } = require("@playwright/test");
 
-test.describe("Authentication on Sauce Demo", () => {
+test.describe("Authentication on Sauce Demo @ui", () => {
   test("User should be able to log in successfully", async ({ page }) => {
     await page.goto("https://www.saucedemo.com/");
     await page.locator("#user-name").fill("standard_user");
